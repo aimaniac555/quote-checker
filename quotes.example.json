@@ -1,0 +1,17 @@
+[
+  {
+    "id": "iana-example-domains",
+    "quote": "a number of domains such as example.com and example.org are maintained for documentation purposes",
+    "url": "https://www.iana.org/help/example-domains"
+  },
+  {
+    "id": "rfc2606-abstract",
+    "quote": "To reduce the likelihood of conflict and confusion, a few top level domain names are reserved ... as examples in documentation",
+    "url": "https://www.rfc-editor.org/rfc/rfc2606.txt"
+  },
+  {
+    "id": "rfc2119-must",
+    "quote": "mean that the definition is an absolute requirement of the specification.",
+    "url": "https://www.rfc-editor.org/rfc/rfc2119.txt"
+  }
+]

@@ -1,0 +1,4 @@
+reports/
+*.state.json
+*.state.json.tmp-*
+quotes.json
